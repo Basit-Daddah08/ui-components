@@ -1,3 +1,7 @@
+A reusable UI component library built with React and Tailwind CSS.
+Includes buttons, badges, cards, form inputs, alerts, and avatars.
+Deployed live on Vercel.
+
 <img width="850" height="4780" alt="ui-components-five-iota vercel app_" src="https://github.com/user-attachments/assets/3218964e-57ff-4757-8e2c-b72aa2afd825" />
 
 # React + Vite
